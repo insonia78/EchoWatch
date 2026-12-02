@@ -1,0 +1,48 @@
+{
+  "zip": {
+    "places": [
+      {
+        "latitude": "38.9000",
+        "longitude": "-77.0000",
+        "place name": "Washington",
+        "state abbreviation": "DC"
+      }
+    ]
+  },
+  "epa": {
+    "Results": {
+      "Message": "Success",
+      "QueryRows": 3,
+      "Facilities": [
+        {
+          "RegistryID": "100",
+          "FacName": "Nearby Waste Facility",
+          "FacStreet": "1 Main St",
+          "FacCity": "Washington",
+          "FacState": "DC",
+          "FacZip": "20001",
+          "FacLat": "38.901",
+          "FacLong": "-77.000",
+          "RCRAIDs": "WASTE-1",
+          "RCRAComplianceStatus": "No Violation Identified",
+          "FacInspectionCount": "2"
+        },
+        {
+          "RegistryID": "200",
+          "FacName": "Water Facility",
+          "FacLat": "38.920",
+          "FacLong": "-77.000",
+          "NPDESIDs": "WATER-1",
+          "CWAComplianceStatus": "Violation Identified"
+        },
+        {
+          "RegistryID": "300",
+          "FacName": "Missing Coordinates",
+          "FacLat": null,
+          "FacLong": "-77.000",
+          "AIRIDs": "AIR-1"
+        }
+      ]
+    }
+  }
+}
