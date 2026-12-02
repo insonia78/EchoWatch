@@ -5,6 +5,15 @@ test.beforeEach(async ({ page }) => {
   await page.goto("/");
 });
 
+test("serves the EchoWatch browser tab icon", async ({ page, request }) => {
+  const icon = page.locator('link[rel="icon"]');
+  await expect(icon).toHaveAttribute("type", "image/svg+xml");
+  const href = await icon.evaluate((element: HTMLLinkElement) => element.href);
+  const response = await request.get(href);
+  expect(response.ok()).toBeTruthy();
+  expect(response.headers()["content-type"]).toContain("image/svg+xml");
+});
+
 test("searches through the API, filters results, and opens a facility record", async ({ page }) => {
   await expect(page.getByText("Your search starts here.")).toBeVisible();
   await page.getByLabel("Address or ZIP code").fill("20001");
